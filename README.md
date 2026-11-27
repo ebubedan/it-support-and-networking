@@ -11,6 +11,12 @@ This repository records tasks I have performed, assisted with, or learned about 
 - **Systems:** biometric attendance-system activation and hotel operations software support.
 - **Hardware and cabling:** cable crimping, intercom cabling and printer maintenance.
 - **Technical exposure:** PBX call diversion, DStv activation and Siemens PLC observation.
+- **Networking learning records**
+- **Cybersecurity awareness activity**
+- **Phishing stimulation report**
+- **Social engineering awareness**
+- **Weekly technical report**
+- 
 
 ## Repository structure
 

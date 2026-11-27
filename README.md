@@ -35,9 +35,19 @@ my-it-journey/
 │   └── siemens-plc-observation.md
 └── internship-log/
     └── activity-summary.md
-```internship-log/
-activity-summary.md
-2026-11-18-daily-report.md
+│
+├── weekly-reports/
+│   └── 2026-11-23-to-2026-11-27.md
+│
+├── networking/
+│   ├── ipv4-and-subnetting.md
+│   ├── arp-and-mac-addresses.md
+│   ├── vlan-and-switching.md
+│   └── network-troubleshooting.md
+│
+└── cybersecurity/
+    └── phishing-awareness-simulation/
+└── README.md
 ## How I document each activity
 
 For each practical task, I aim to record:
